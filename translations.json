@@ -24,12 +24,12 @@
     "lastChange": "2026-12-05T12:31:22.212440+01:00"
   },
   "it": {
-    "percent": 0,
+    "percent": 100,
     "total": 2209,
-    "translated": 0,
-    "fuzzy": 2209,
-    "readySince": null,
-    "lastChange": "2026-12-07T23:32:29.665172+01:00"
+    "translated": 2209,
+    "fuzzy": 0,
+    "readySince": "2026-12-08",
+    "lastChange": "2026-12-08T00:45:25.701327+01:00"
   },
   "pl": {
     "percent": 0,
